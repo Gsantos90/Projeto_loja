@@ -1,0 +1,4 @@
+[build]
+  base = "TomorrowLab_3/Page"
+  command = "echo \"No build\""
+  publish = "/"

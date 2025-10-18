@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>TomorrowLab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="navbar">
+    <a class="navbar-logo" href="../Home/index.html">TomorrowLab</a>
+    <div class="nav-menu">
+      <a href="../Produtos/index.html">Produtos</a>
+      <a href="../Carrinho/Index.html">Carrinho</a>
+      <a href="../LoginCadastro/Pages/login.html">Login</a>
+      <a href="../LoginCadastro/Pages/cadastro.html">Cadastro</a>
+    </div>
+  </nav>
+</header>
+<div class="checkout-container">
+  <div class="checkout-left">
+    <!-- Dados cadastrais -->
+    <div class="checkout-card">
+      <h2><span class="circle circle-dark">1</span> Dados cadastrais</h2>
+      <form class="form-flex">
+        <div class="row g-2">
+          <div class="col-md-6">
+            <label class="form-label">Nome</label>
+            <input type="text" class="form-control" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Sobrenome</label>
+            <input type="text" class="form-control" required>
+          </div>
+        </div>
+        <div class="row g-2 mt-2">
+          <div class="col-md-6">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" required>
+          </div>
+          <div class="col-md-3">
+            <label class="form-label">CPF</label>
+            <input type="text" class="form-control" required>
+          </div>
+          <div class="col-md-3">
+            <label class="form-label">Telefone</label>
+            <input type="text" class="form-control" required>
+          </div>
+        </div>
+        <div class="form-btn-wrapper">
+          <button type="button" class="salvar-btn">Salvar</button>
+        </div>
+      </form>
+    </div>
+    <!-- Endereço -->
+    <div class="checkout-card mt-3">
+      <h2><span class="circle">2</span> Endereço</h2>
+      <form class="form-flex">
+        <div class="row g-2">
+          <div class="col-md-8">
+            <label class="form-label">Endereço</label>
+            <input type="text" class="form-control" required>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Número</label>
+            <input type="text" class="form-control" required>
+          </div>
+        </div>
+        <div class="row g-2 mt-2">
+          <div class="col-md-4">
+            <label class="form-label">Bairro</label>
+            <input type="text" class="form-control" required>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Cidade</label>
+            <input type="text" class="form-control" required>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Estado</label>
+            <input type="text" class="form-control" required>
+          </div>
+        </div>
+        <div class="mt-2">
+          <label class="form-label">CEP</label>
+          <input type="text" class="form-control" required>
+        </div>
+        <div class="form-btn-wrapper">
+          <button type="button" class="salvar-btn">Salvar</button>
+        </div>
+      </form>
+    </div>
+    <!-- Pagamento -->
+    <div class="checkout-card mt-3">
+      <h2><span class="circle circle-dark">3</span> Forma de pagamento</h2>
+      <form class="form-flex">
+        <div class="form-check mb-2">
+          <input class="form-check-input" type="radio" name="pagamento" id="pagamentoCartao" value="cartao">
+          <label class="form-check-label" for="pagamentoCartao">Cartão de Crédito</label>
+        </div>
+        <div class="form-check mb-2">
+          <input class="form-check-input" type="radio" name="pagamento" id="pagamentoPix" value="pix">
+          <label class="form-check-label" for="pagamentoPix">Pix</label>
+        </div>
+        <div id="cartaoCampos" style="display:none;">
+          <div class="row g-2">
+            <div class="col-md-6">
+              <label class="form-label">Número do cartão</label>
+              <input type="text" class="form-control">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Nome impresso</label>
+              <input type="text" class="form-control">
+            </div>
+          </div>
+          <div class="row g-2 mt-2">
+            <div class="col-md-4">
+              <label class="form-label">Validade</label>
+              <input type="text" class="form-control" placeholder="MM/AA">
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">CVV</label>
+              <input type="text" class="form-control">
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">CPF do titular</label>
+              <input type="text" class="form-control">
+            </div>
+          </div>
+        </div>
+        <div class="form-btn-wrapper">
+          <button type="button" class="salvar-btn">Salvar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+    <div class="summary-section">
+      <div class="summary-title">Resumo do pedido</div>
+      <div id="resumo-produtos"></div>
+      <div class="summary-info">
+        <div class="summary-info-row">
+          <span>subtotal</span> <span id="resumo-subtotal"></span>
+        </div>
+        <div class="summary-info-row">
+          <span>entrega</span> <span id="resumo-entrega">R$ 9,99</span>
+        </div>
+        <div class="summary-info-row total">
+          <span>total</span> <span id="resumo-total"></span>
+        </div>
+      </div>
+      <button id="finalizarCompra" class="finalizar-btn" disabled>finalizar compra</button>
+      <div class="privacy">Ao continuar com o acesso, você concorda com o nosso <a href="#">Aviso de Privacidade</a>.</div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

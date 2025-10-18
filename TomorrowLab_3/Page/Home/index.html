@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>TomorrowLab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+ <header>
+        <nav class="navbar">
+            <a class="navbar-logo" href="index.html">TomorrowLab</a>
+            
+            <div class="nav-menu">
+                <a href="http://127.0.0.1:5500/TomorrowLab_3/Page/Produtos/index.html">Produtos</a>
+                <a href="http://127.0.0.1:5500/TomorrowLab_3/Page/Carrinho/Index.html">Carrinho</a>
+                <a href="../LoginCadastro/Pages/login.html">Login</a>
+                <a href="../LoginCadastro/Pages/cadastro.html">Cadastro</a>
+            </div>
+        </nav>
+    </header>
+
+  <main>
+    <section class="hero pt-5">
+      <div class="hero-text container-fluid mt-5">
+        <h2 class="display-4 fw-bold"> O Futuro <abbr title="ou quase.">chegou!</abbr></h2>
+        <p class="lead">Onde as soluções para o trabalho são mais épicas na descrição do que na prática. <br></p>
+        <p>Por aqui, os produtos que não resolvem seus bugs, mas pelo menos vão te fazer rir deles.</p> 
+  <a href="http://127.0.0.1:5500/TomorrowLab_3/Page/Produtos/index.html" class="btn btn-primary btn-lg mt-3">Explorar Produtos</a>
+      </div>
+    </section>
+
+  <section class="produtos-destaque container my-5">
+    <h2 class="text-center mb-4">OFERTAS HIGH-SPEED</h2>
+            
+    <div class="row row-cols-1 row-cols-md-3 g-4"> 
+                
+      <div class="col">
+        <div class="card h-100 text-center p-3">
+          <img src="img/Cafeteira_Telepática.png" class="card-img-top mx-auto" alt="Cafeteira Telepática">
+          <div class="card-body">
+            <h3 class="card-title">Cafeteira telepática</h3>
+            <p class="card-text">Lê sua mente e prepara o café exatamente do jeito que você quer.</p>
+            <p class="mb-0"><strong>DE:</strong><del>R$ 199,00</del></p>
+            <p><strong>POR:</strong>R$198,99</p>
+            <button class="btn btn-success btn-add-carrinho-home" data-product-id="4" data-product-name="Cafeteira Telepática" data-product-price="198.99" data-product-image="img/Cafeteira_Telepática.png">Adicionar ao carrinho</button>
+          </div>
+        </div>
+      </div>
+                
+      <div class="col">
+        <div class="card h-100 text-center p-3">
+        <img src="img/Caneta_corrigevida.png" class="card-img-top mx-auto" alt="Caneta Corrigevida">
+          <div class="card-body">
+            <h3 class="card-title">Caneta corrige vida</h3>
+            <p class="card-text">Ao escrever promete corrigir os <abbr title="Não funciona com segunda-feira, nem com ex-namorados.">erros do passado.</abbr></p>
+            <p class="mb-0"><strong>DE:</strong><del>R$ 99,00</del></p>
+            <p><strong>POR:</strong>R$98,99</p>
+            <button class="btn btn-success btn-add-carrinho-home" data-product-id="2" data-product-name="Caneta que Corrige a Vida" data-product-price="98.99" data-product-image="img/Caneta_corrigevida.png">Adicionar ao carrinho</button>
+          </div>
+        </div>
+      </div>
+                
+      <div class="col">
+        <div class="card h-100 text-center p-3">
+          <img src="img/Meia_antigravidade.png" class="card-img-top mx-auto" alt="Meia Antigravidade">
+            <div class="card-body">
+              <h3 class="card-title">Meia antigravidade</h3>
+              <p class="card-text">Te deixa flutuar 1 centímetro do chão, para aliviar a pressão nos pés.</p>
+              <p class="mb-0"><strong>DE:</strong><del>R$ 129,00</del></p>
+              <p><strong>POR:</strong>R$128,99</p>
+              <button class="btn btn-success btn-add-carrinho-home" data-product-id="1" data-product-name="Meia Anti-gravidade" data-product-price="128.99" data-product-image="img/Meia_antigravidade.png">Adicionar ao carrinho</button>
+            </div>
+          </div>
+        </div>
+    </div>
+  </section>
+  <section class="depoimentos-carrossel py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">VALIDAÇÃO DOS BETA TESTERS</h2>
+
+    <div id="depoimentoCarousel" class="carousel slide" data-bs-ride="carousel">
+
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#depoimentoCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#depoimentoCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#depoimentoCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#depoimentoCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <div class="row align-items-center">
+      <div class="col-md-6 text-center">
+        <img src="img/Óculos.png" class="d-block w-75 mx-auto rounded-3 shadow" alt="Depoimento 1 - Cliente do Óculos">
+      </div>
+      <div class="col-md-6 p-4">
+        <blockquote class="blockquote">
+        <p class="mb-0 fs-4 fst-italic">"Adeus, burnout de Zoom! Esses óculos são um salva-vidas. Agora eu foco no que importa de verdade e a paz reina. Minha mente agradece demais!"</p>
+        <footer class="blockquote-footer mt-3">Gleison Martins. <cite title="Produto"> (Óculos Anti-Reunião)</cite></footer>
+        </blockquote>
+      </div>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="row align-items-center">
+      <div class="col-md-6 text-center">
+        <img src="img/Meia.png" class="d-block w-75 mx-auto rounded-3 shadow" alt="Depoimento 2 - Cliente da Meia Antigravidade">
+      </div>
+      <div class="col-md-6 p-4">
+        <blockquote class="blockquote">
+        <p class="mb-0 fs-4 fst-italic">"Passei o dia acabada, mas essa meia me salvou! Sinto que estou, literalmente, 1 centímetro acima dos meus problemas de cansaço. A pressão sumiu!</p>
+        <footer class="blockquote-footer mt-3">Samanta A. <cite title="Produto"> (Meia Antigravidade)</cite></footer>
+        </blockquote>
+      </div>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="row align-items-center">
+      <div class="col-md-6 text-center">
+        <img src="img/Cafeteira.png" class="d-block w-75 mx-auto rounded-3 shadow" alt="Depoimento 3 - Cafeteira Telepática">
+      </div>
+      <div class="col-md-6 p-4">
+        <blockquote class="blockquote">
+        <p class="mb-0 fs-4 fst-italic">"Eu nem sabia se queria expresso ou latte, mas ela já estava pronta. É assustador! Acho que a cafeteira lê minha mente melhor do que meu marido."</p>
+        <footer class="blockquote-footer mt-3">Paula Gonçalves. <cite title="Produto"> (Cafeteira Telepática)</cite></footer>
+        </blockquote>
+      </div>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="row align-items-center">
+      <div class="col-md-6 text-center">
+        <img src="img/Relógio.png" class="d-block w-75 mx-auto rounded-3 shadow" alt="Depoimento 4 - Cliente do Relogio Volta no tempo">
+      </div>
+      <div class="col-md-6 p-4">
+        <blockquote class="blockquote">
+        <p class="mb-0 fs-4 fst-italic">"Perdi a reunião, liguei o relógio, e voltei a tempo de dizer: 'Eu não cochilei, estava apenas preparando a minha chegada triunfal.' Esse relógio é o melhor truque para parecer produtivo. Próxima missão: desfazer aquele e-mail da sexta-feira."</p>
+        <footer class="blockquote-footer mt-3">Lucas S. <cite title="Produto"> (Relógio que Volta no Tempo (ou tenta))</cite></footer>
+        </blockquote>
+      </div>
+      </div>
+    </div>
+
+    </div> <button class="carousel-control-prev" type="button" data-bs-target="#depoimentoCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#depoimentoCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Próximo</span>
+        </button>
+
+    </div> 
+    </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h2>Sobre Nós</h2>
+        <p class="small mb-1">Se você chegou até o rodapé, já sabe: Somos especialistas em soluções para o trabalho e a vida que só existem na nossa imaginação.</p>
+        <p class="small mb-0">Obrigado por acreditar no futuro conosco. Ou, pelo menos, por rir dele. </p><br>
+        <p class="small mb-0">(Obs.: Nossos advogados garantem que nada aqui funciona como o prometido.)</p><br>
+      </div>
+
+      <div class="footer-section contact">
+        <h2>Contate-nos</h2>
+        <p>Email: <a href="mailto:info@.pt">tomorrowLab@gmail.com</a></p>
+        <p>Telefone: +351 912 345 678</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Loja Virtual. Todos os direitos reservados.</p>
+      </div>
+  </footer>
+  <script src="./main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="/ecommerce.js"></script>
+  <script>
+    // Função para adicionar ao carrinho e redirecionar
+    function adicionarAoCarrinhoEIr(produtoId, nome, preco, imagem) {
+      let carrinho = JSON.parse(localStorage.getItem('carrinho')) || [];
+      const produtoExistente = carrinho.find(item => item.id === parseInt(produtoId));
+      if (produtoExistente) {
+        produtoExistente.quantidade += 1;
+      } else {
+        const novoItem = {
+          id: parseInt(produtoId),
+          nome: nome,
+          preco: parseFloat(preco),
+          imagem: imagem,
+          quantidade: 1
+        };
+        carrinho.push(novoItem);
+      }
+      localStorage.setItem('carrinho', JSON.stringify(carrinho));
+      window.location.href = 'http://127.0.0.1:5500/TomorrowLab_3/Page/Carrinho/Index.html';
+    }
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelectorAll('.btn-add-carrinho-home').forEach(btn => {
+        btn.addEventListener('click', function() {
+          adicionarAoCarrinhoEIr(
+            this.getAttribute('data-product-id'),
+            this.getAttribute('data-product-name'),
+            this.getAttribute('data-product-price'),
+            this.getAttribute('data-product-image')
+          );
+        });
+      });
+    });
+  </script>
+ 
+</body>
+</html>
